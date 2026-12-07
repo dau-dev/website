@@ -20,6 +20,13 @@ export const RESULTS: Result[] = [
       'With a six-million-row table on the card, the CPU and card together finished in 4.2 ms, against 10.4 ms for the CPU alone. The planner picks the split from measured costs.'
   },
   {
+    benchmark: 'TPC-H query 1, with the table loaded on the card',
+    board: 'dpv2',
+    outcome: '~5.8× faster with the card added',
+    detail:
+      'The card adds up price, discount and quantity over six million rows in 36 groups; the CPU combines the groups into the four result rows. Together they took 5.4 ms. The fastest CPU-only version we could write took 31 ms, and the query as usually written took 102 ms.'
+  },
+  {
     benchmark: 'TPC-H query 18, with the table loaded on the card',
     board: 'dpv2',
     outcome: '~4× faster with the card added',

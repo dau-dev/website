@@ -11,6 +11,7 @@ test('home page presents the platform, proof, and contact', async ({ page }) => 
   await expect(page.getByText('A PCIe card in your desktop.')).toBeVisible();
   await expect(page.getByRole('heading', { name: /About 2\.5× faster with a dau card\./ })).toBeVisible();
   await expect(page.getByText('~2.5× faster with the card added')).toBeVisible();
+  await expect(page.getByRole('rowheader', { name: 'TPC-H query 1, with the table loaded on the card' })).toBeVisible();
   await expect(
     page.getByRole('rowheader', { name: 'TPC-H query 18, with the table loaded on the card' })
   ).toBeVisible();
