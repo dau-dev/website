@@ -20,6 +20,20 @@ export const RESULTS: Result[] = [
       'With a six-million-row table on the card, the CPU and card together finished in 4.2 ms, against 10.4 ms for the CPU alone. The planner picks the split from measured costs.'
   },
   {
+    benchmark: 'TPC-H query 18, with the table loaded on the card',
+    board: 'dpv2',
+    outcome: '~4× faster with the card added',
+    detail:
+      'The card totals the quantity of every order across six million rows and returns the 57 orders above the threshold; the CPU finishes the query. Together they took 9.8 ms. The fastest CPU-only version we could write took 38 ms, and the query as usually written took 91 ms.'
+  },
+  {
+    benchmark: 'TPC-H query 21, with the table loaded on the card',
+    board: 'dpv2',
+    outcome: '~2× faster with the card added',
+    detail:
+      'The card finds the orders with exactly one late delivery, made by a supplier in one country; the CPU finishes the query. Together they took 9.2 ms. The fastest CPU-only version we could write took 19 ms, and the query as usually written took 204 ms. For this run suppliers are stored grouped by country, which the official TPC-H rules do not allow; the CPU-only version used the same table.'
+  },
+  {
     benchmark: 'A full day of NYSE TAQ trades turned into OHLCV bars',
     board: 'dpv1',
     outcome: '137.4M trades, 2.44M bars',
