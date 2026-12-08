@@ -70,11 +70,11 @@
 <section id="evidence" class="mt-20 scroll-mt-24">
   <p class="label mb-3">03 · Evidence</p>
   <h2 class="text-3xl font-semibold tracking-tight">
-    About 2.5× faster with a dau card.<span aria-hidden="true">*</span>
+    Up to 4× faster with a dau card.<span aria-hidden="true">*</span>
   </h2>
   <p class="mt-5 max-w-3xl leading-relaxed text-muted">
-    *On TPC-H query 6, a standard analytics benchmark, adding a dau card to the host made the query about 2.5× faster.
-    Every figure matches its software reference exactly.
+    *On queries 1 and 18 of TPC-H, a standard analytics benchmark, adding a dau card to the host made each query about
+    4× faster than the fastest CPU-only version we could write. Every figure matches its software reference exactly.
   </p>
   <div class="mt-8"><Results /></div>
 </section>
