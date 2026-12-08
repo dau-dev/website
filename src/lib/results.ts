@@ -13,32 +13,32 @@ export interface Result {
 
 export const RESULTS: Result[] = [
   {
-    benchmark: 'TPC-H query 1, with the table loaded on the card',
-    board: 'dpv2',
-    outcome: '~4.3× faster with the card added',
-    detail:
-      'The card adds up price, discount and quantity over six million rows in 36 groups; the CPU combines the groups into the four result rows. Together they took 7.4 ms. The fastest CPU-only version we could write took 32 ms, and the query as usually written took 103 ms.'
-  },
-  {
     benchmark: 'TPC-H query 18, with the table loaded on the card',
     board: 'dpv2',
-    outcome: '~4.1× faster with the card added',
+    outcome: '~5.5× faster with the card added',
     detail:
-      'The card totals the quantity of every order across six million rows and returns the 57 orders above the threshold; the CPU finishes the query. Together they took 9.7 ms. The fastest CPU-only version we could write took 40 ms, and the query as usually written took 94 ms.'
+      'The card totals the quantity of every order across 60 million rows and returns the 624 orders above the threshold; the CPU finishes the query. Together they took 65 ms. The fastest CPU-only version we could write took 357 ms, and the query as usually written took 1,041 ms.'
+  },
+  {
+    benchmark: 'TPC-H query 1, with the table loaded on the card',
+    board: 'dpv2',
+    outcome: '~5.3× faster with the card added',
+    detail:
+      'The card adds up price, discount and quantity in 36 groups over most of 60 million rows; the CPU takes the remaining rows and combines the groups into the four result rows. Together they took 50 ms. The fastest CPU-only version we could write took 268 ms, and the query as usually written took 1,030 ms.'
   },
   {
     benchmark: 'TPC-H query 6, with the table loaded on the card',
     board: 'dpv2',
-    outcome: '~1.35× faster with the card added',
+    outcome: '~1.6× faster with the card added',
     detail:
-      'With a six-million-row table on the card, the CPU and the card each take part of the rows and finish in 4.0 ms. The fastest CPU-only version we could write took 5.4 ms, and the query as usually written took 8.3 ms. The planner picks the split from measured costs.'
+      'With a 60-million-row table on the card, the CPU and the card each take part of the rows and finish in 27 ms. The fastest CPU-only version we could write took 44 ms, and the query as usually written took 78 ms. The planner picks the split from measured costs.'
   },
   {
     benchmark: 'TPC-H query 21, with the table loaded on the card',
     board: 'dpv2',
     outcome: '~1.25× faster with the card added',
     detail:
-      'The card finds the orders with exactly one late delivery, made by a supplier in one country; the CPU finishes the query. Together they took 11.1 ms. The fastest CPU-only version we could write took 13.9 ms, and the query as usually written took 206 ms. For this run suppliers are stored grouped by country, which the official TPC-H rules do not allow; the CPU-only version used the same table.'
+      'The card finds the orders with exactly one late delivery, made by a supplier in one country, across six million rows; the CPU finishes the query. Together they took 11.1 ms. The fastest CPU-only version we could write took 13.9 ms, and the query as usually written took 206 ms. For this run suppliers are stored grouped by country, which the official TPC-H rules do not allow; the CPU-only version used the same table.'
   },
   {
     benchmark: 'A full day of NYSE TAQ trades turned into OHLCV bars',
