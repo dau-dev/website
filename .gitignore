@@ -9,11 +9,7 @@ node_modules
 !.env.example
 .DS_Store
 
-<<<<<<< before updating
 # AI
 AGENTS.md
 ROADMAP.md
-=======
-# Documentation
 docs/superpowers
->>>>>>> after updating
