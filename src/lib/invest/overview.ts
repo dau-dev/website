@@ -9,15 +9,15 @@ export const TBD = 'TBD';
 export const CONTACT = 'admin@1kbgz.com';
 
 export const RELEASES = [
-  { key: 'dau-core', value: '0.14.0 on PyPI', note: 'Operator cores, golden models, capability contracts' },
-  { key: 'dau-build', value: '0.21.0 on PyPI', note: 'Specs to bitstream, Vivado or yosys' },
-  { key: 'dau-sim', value: '0.4.0 on PyPI', note: 'Cycle-accurate simulation' },
-  { key: 'dau-driver', value: '0.5.0 on PyPI', note: 'XDMA host I/O on Linux and macOS' },
-  { key: 'dau-scheduler', value: '0.4.0 on PyPI', note: 'Cost-based host/device split' },
+  { key: 'dau-core', value: 'On PyPI', note: 'Operator cores, golden models, capability contracts' },
+  { key: 'dau-build', value: 'On PyPI', note: 'Specs to bitstream, Vivado or yosys' },
+  { key: 'dau-sim', value: 'On PyPI', note: 'Cycle-accurate simulation' },
+  { key: 'dau-driver', value: 'On PyPI', note: 'XDMA host I/O on Linux and macOS' },
+  { key: 'dau-scheduler', value: 'On PyPI', note: 'Cost-based host/device split' },
   { key: 'dau-polars', value: 'Private, release in preparation', note: 'Polars plan capture and execution' },
-  { key: 'dau-timeseries', value: '0.0.0 on PyPI', note: 'As-of joins, time bars, rolling windows' },
-  { key: 'dau-optimizer', value: '0.0.0 on PyPI', note: 'Batched small convex solves' },
-  { key: 'dau-ml', value: 'Private, name held on PyPI', note: 'Model scoring inside queries' }
+  { key: 'dau-timeseries', value: 'On PyPI', note: 'As-of joins, time bars, rolling windows' },
+  { key: 'dau-optimizer', value: 'On PyPI', note: 'Batched small convex solves' },
+  { key: 'dau-ml', value: 'Private', note: 'Model scoring inside queries' }
 ];
 
 export const MILESTONES = [
