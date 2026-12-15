@@ -62,7 +62,7 @@
   <h2 class="text-3xl font-semibold tracking-tight">Two boards running, five packages released.</h2>
   <div class="mt-8 grid gap-10 md:grid-cols-2">
     <SpecTable caption="Milestones on silicon" headings={['Milestone', 'Status']} rows={MILESTONES} />
-    <SpecTable caption="Software" headings={['Package', 'Release', 'Scope']} rows={RELEASES} />
+    <SpecTable caption="Software" headings={['Package', 'Availability', 'Scope']} rows={RELEASES} />
   </div>
   <div class="mt-10"><Boards specsOpen /></div>
 </section>

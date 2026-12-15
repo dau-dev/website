@@ -20,7 +20,12 @@
     { name: 'dau-driver', text: 'Host I/O over XDMA on Linux and macOS: discovery, registers, DMA, and jobs.' },
     { name: 'dau-scheduler', text: 'Decides how much of each query runs on the FPGA, based on measured costs.' },
     { name: 'dau-build', text: 'Declarative build specs through synthesis, programming, and smoke tests.' },
-    { name: 'dau-sim', text: 'Cycle-accurate simulation for Amaranth and SystemVerilog, with a cocotb backend.' }
+    { name: 'dau-sim', text: 'Cycle-accurate simulation for Amaranth and SystemVerilog, with a cocotb backend.' },
+    { name: 'dau-timeseries', text: 'As-of joins, time bars, and rolling windows, with their reference models.' },
+    {
+      name: 'dau-optimizer',
+      text: 'Batched small convex solves: QP problem families, reference solvers, and integer models of the methods a card runs.'
+    }
   ];
 </script>
 
@@ -172,10 +177,11 @@
         An open core that runs on boards you can buy.
       </h2>
       <p class="mt-6 text-lg leading-relaxed text-muted">
-        The operator cores and their reference models, the build system, the simulator, the host driver, and the
-        scheduler are Apache 2.0 licensed and published on GitHub and PyPI. They run on off-the-shelf FPGA development
-        boards, so you can build the same bitstreams we run and add tiles in your own package. Boards built for dau are
-        available through the design partner program. The Polars integration will be released soon.
+        The operator cores and their reference models, the build system, the simulator, the host driver, the scheduler,
+        and the time-series and optimizer packages are Apache 2.0 licensed and published on GitHub and PyPI. They run on
+        off-the-shelf FPGA development boards, so you can build the same bitstreams we run and add tiles in your own
+        package. Boards built for dau are available through the design partner program. The Polars integration will be
+        released soon, followed by dau-ml for scoring trained models inside a query.
       </p>
       <!-- Focusable so keyboard users can scroll it when it overflows. -->
       <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
