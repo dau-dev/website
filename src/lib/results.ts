@@ -71,6 +71,8 @@ export const BOARDS: Board[] = [
     status: 'First platform',
     summary: 'Thunderbolt device',
     specs: [
+      { key: 'Card', value: 'RHS Research NiteFury II' },
+      { key: 'FPGA part', value: 'xc7a200tfbg484-2' },
       { key: 'Logic', value: '134K LUTs' },
       { key: 'Memory', value: '1 GB DDR3' },
       { key: 'Host link', value: 'PCIe Gen2 x2 over Thunderbolt' }
@@ -82,6 +84,8 @@ export const BOARDS: Board[] = [
     status: 'Current platform',
     summary: 'PCIe card',
     specs: [
+      { key: 'Card', value: 'ALINX AX7325B' },
+      { key: 'FPGA part', value: 'xc7k325tffg900-2' },
       { key: 'Logic', value: '204K LUTs' },
       { key: 'Memory', value: '2 GB onboard + 8 GB SODIMM DDR3' },
       { key: 'Host link', value: 'PCIe x8' },
@@ -94,6 +98,8 @@ export const BOARDS: Board[] = [
     status: 'In design',
     summary: 'PCIe card for servers',
     specs: [
+      { key: 'Card', value: 'Silicom fb4CGg3' },
+      { key: 'FPGA part', value: 'xcvu9p-flgb2104-2-i' },
       { key: 'Memory', value: 'DDR4, capacity to be set' },
       { key: 'Host link', value: 'PCIe' },
       { key: 'Card to card', value: 'Direct fabric links' }

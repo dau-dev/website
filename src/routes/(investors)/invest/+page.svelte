@@ -59,7 +59,7 @@
 
 <section id="built" class="mt-20 scroll-mt-24">
   <p class="label mb-3">02 · What exists</p>
-  <h2 class="text-3xl font-semibold tracking-tight">Two boards running, five packages released.</h2>
+  <h2 class="text-3xl font-semibold tracking-tight">Two boards running, seven packages released.</h2>
   <div class="mt-8 grid gap-10 md:grid-cols-2">
     <SpecTable caption="Milestones on silicon" headings={['Milestone', 'Status']} rows={MILESTONES} />
     <SpecTable caption="Software" headings={['Package', 'Availability', 'Scope']} rows={RELEASES} />
