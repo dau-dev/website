@@ -36,3 +36,9 @@
     </article>
   {/each}
 </div>
+<p class="mt-6 max-w-3xl text-sm leading-relaxed text-muted">
+  Each board is one Hydra yaml file in
+  <a class="underline hover:text-fg" href="https://github.com/dau-dev/dau-boards">dau-boards</a>: its part, pins, memory
+  tiers, PCIe personality, and placeable resource budget. Adding a board means adding a file. The
+  <a class="underline hover:text-fg" href="https://dau-dev.github.io/dau-boards/">documentation</a> lists the boards.
+</p>

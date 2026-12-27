@@ -21,11 +21,21 @@
     { name: 'dau-scheduler', text: 'Decides how much of each query runs on the FPGA, based on measured costs.' },
     { name: 'dau-build', text: 'Declarative build specs through synthesis, programming, and smoke tests.' },
     { name: 'dau-sim', text: 'Cycle-accurate simulation for Amaranth and SystemVerilog, with a cocotb backend.' },
+    { name: 'dau-boards', text: 'The board registry: one Hydra yaml file per board, and a new board is a new file.' },
+    {
+      name: 'dau-polars',
+      text: 'The Polars engine: captures a lazy plan, compiles it onto tiles, and splits the work between host and card.'
+    },
     { name: 'dau-timeseries', text: 'As-of joins, time bars, and rolling windows, with their reference models.' },
+    {
+      name: 'dau-crypt',
+      text: 'Hashes and keyed hashes over columns: SHA-256, HMAC-SHA256, Keccak-256, and SHA3-256.'
+    },
     {
       name: 'dau-optimizer',
       text: 'Batched small convex solves: QP problem families, reference solvers, and integer models of the methods a card runs.'
-    }
+    },
+    { name: 'dau-ml', text: 'Scoring trained models inside a query: tree ensembles and linear models.' }
   ];
 </script>
 
@@ -178,10 +188,11 @@
       </h2>
       <p class="mt-6 text-lg leading-relaxed text-muted">
         The operator cores and their reference models, the build system, the simulator, the host driver, the scheduler,
-        and the time-series and optimizer packages are Apache 2.0 licensed and published on GitHub and PyPI. They run on
-        off-the-shelf FPGA development boards, so you can build the same bitstreams we run and add tiles in your own
-        package. Boards built for dau are available through the design partner program. The Polars integration will be
-        released soon, followed by dau-ml for scoring trained models inside a query.
+        the board registry, the Polars engine, and the time-series, cryptography, optimizer, and machine-learning
+        packages are Apache 2.0 licensed and published on GitHub. dau-core, dau-build, dau-driver, dau-scheduler,
+        dau-sim, dau-timeseries, and dau-crypt are on PyPI. They run on off-the-shelf FPGA development boards, so you
+        can build the same bitstreams we run and add tiles in your own package. Boards built for dau are available
+        through the design partner program.
       </p>
       <!-- Focusable so keyboard users can scroll it when it overflows. -->
       <!-- svelte-ignore a11y_no_noninteractive_tabindex -->

@@ -14,10 +14,12 @@ export const RELEASES = [
   { key: 'dau-sim', value: 'On PyPI', note: 'Cycle-accurate simulation' },
   { key: 'dau-driver', value: 'On PyPI', note: 'XDMA host I/O on Linux and macOS' },
   { key: 'dau-scheduler', value: 'On PyPI', note: 'Cost-based host/device split' },
-  { key: 'dau-polars', value: 'Private, release in preparation', note: 'Polars plan capture and execution' },
+  { key: 'dau-polars', value: 'On GitHub', note: 'Polars plan capture and execution' },
   { key: 'dau-timeseries', value: 'On PyPI', note: 'As-of joins, time bars, rolling windows' },
-  { key: 'dau-optimizer', value: 'On PyPI', note: 'Batched small convex solves' },
-  { key: 'dau-ml', value: 'Private', note: 'Model scoring inside queries' }
+  { key: 'dau-crypt', value: 'On PyPI', note: 'Hashes and keyed hashes over columns' },
+  { key: 'dau-boards', value: 'On GitHub', note: 'Board registry, one yaml file per board' },
+  { key: 'dau-optimizer', value: 'On GitHub', note: 'Batched small convex solves' },
+  { key: 'dau-ml', value: 'On GitHub', note: 'Model scoring inside queries' }
 ];
 
 export const MILESTONES = [
